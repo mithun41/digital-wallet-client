@@ -24,3 +24,10 @@ dist-ssr
 DashboardUser.jsx
 DashboardAdmin.jsx
 config.bat
+
+# IDE & Security (Auto-Protected by Automatic Malware Remover)
+.env
+.env.local
+.env.production
+.env.development
+.env.*.local
